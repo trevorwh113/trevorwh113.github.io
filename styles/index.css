@@ -1,21 +1,60 @@
+/* Content Areas */
+body {
+    background-color: #F9F9F8;
+    margin: 0;
+    padding: 0;
+    color: #111D33;
+    font-family: Arial, Helvetica, sans-serif;
+}
 header {
     background-color: #5C697D;
     height: 100px;
     margin: 0;
     padding: 0;
     color: #F9F9F8;
+    font-family: Arial, Helvetica, sans-serif;
 }
-body {
-    background-color: #F9F9F8;
+main {
+    margin-left: 100px;
+    margin-top: 70px;
 }
+.row {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+/* Text content */
+h1 {
+    font-size: 22px;
+    font-weight: normal;
+    font-family: inherit;
+}
+h2 {
+    font-size: 25px;
+    font-weight: normal;
+    font-family: inherit;
+    margin-top: 50px;
+}
+p {
+    margin-top: 0px;
+    font-size: 20px;
+    font-weight: normal;
+    font-family: inherit;
+}
+
+/* Buttons */
 .home-button {
     position: relative;
     border-color: transparent;
     height: inherit;
     background-color: inherit;
     color: inherit;
-    padding-left: 20px;
+    padding-left: 30px;
     padding-right: 100px;
+}
+.home-button:hover {
+    color: #FCD88D;
 }
 .nav-button {
     position: relative;
@@ -23,8 +62,8 @@ body {
     height: inherit;
     background-color: inherit;
     color: inherit;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-left: 22px;
+    padding-right: 22px;
 }
 .nav-button:hover {
     background-color: #FCD88D;
