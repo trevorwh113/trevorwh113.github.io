@@ -5,7 +5,6 @@
     <title>Trevor White</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--CSS style sheet for home page-->
     <link rel="stylesheet" type="text/css" href="./styles/index.css">
 </head>
 
@@ -14,7 +13,7 @@
     <!--Navigation Bar-->
     <!-- TODO: Implement the links -->
     <header>
-        <button class="home-button">
+        <button class="home-button" onclick="window.location.href='./index.html'">
             <h1>Trevor White</h1>
         </button>
         <button class="nav-button">
@@ -25,17 +24,16 @@
         </button>
     </header>
 
-    <!-- TODO: Implement project buttons -->
     <!-- TODO: Replace with real content -->
-    <!-- TODO: Restructure to allow a scroll bar -->
+    <!-- TODO: Restructure to allow a scroll bar + limit text length -->
     <main style="padding-bottom: 2vh;">
 
-        <h2>About</h2>
+        <h1>About</h1>
         <div class="row">
             <img 
                 src="images/Headshot_Profile_TW.png"
                 alt="Profile view of Trevor"
-                widgth="285px"
+                width="285px"
                 height="313px">
             <p>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean sit amet euismod metus, a varius diam. 
@@ -46,9 +44,22 @@
             </p>
         </div>
 
-        <h2>Projects</h2>
-        <div>
-        </div>
+        <h1>Projects</h1>
+        
+        <button class="proj-button" onclick="window.location.href='./project1.html'">
+            <div class="row">
+                <img
+                    src=""
+                    alt=""
+                    width="100px"
+                    height="100px">
+                <div>
+                    <h1>Project Title</h1>
+                    <p>A brief description of the project; a couple descriptive sentences only.</p>
+                </div>
+                <i class="right-arrow"></i>
+            </div>  
+        </button>
 
     </main>
 

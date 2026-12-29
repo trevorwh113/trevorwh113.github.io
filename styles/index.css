@@ -25,20 +25,31 @@ main {
 }
 
 /* Text content */
-h1 {
+header h1 {
     font-size: 22px;
     font-weight: normal;
     font-family: inherit;
 }
-h2 {
+main h1 {
     font-size: 25px;
     font-weight: normal;
     font-family: inherit;
     margin-top: 50px;
 }
-p {
+main p {
     margin-top: 0px;
     font-size: 20px;
+    font-weight: normal;
+    font-family: inherit;
+}
+.proj-button h1 {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: inherit;
+}
+.proj-button p {
+    font-size: 18px;
     font-weight: normal;
     font-family: inherit;
 }
@@ -68,4 +79,30 @@ p {
 .nav-button:hover {
     background-color: #FCD88D;
     color: #111D33;
+}
+.proj-button {
+    background-color: #D6DCE5;
+    color: inherit;
+    position: relative;
+    text-align: left;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+}
+.proj-button:hover {
+    background-color: #f8e3b7;
+}
+
+.right-arrow {
+    border: solid;
+    border-width: 0 3px 3px 0;
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    padding: 3px;
+    margin-top: 30px;
+    margin-left: 10px;
+    margin-right: 30px;
+    transform: rotate(315deg);
+    -webkit-transform: rotate(315deg);
 }
