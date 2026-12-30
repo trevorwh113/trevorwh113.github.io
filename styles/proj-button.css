@@ -20,6 +20,7 @@
     width: inherit;
     display:flex;
     justify-content: space-between;
+    margin-bottom: 25px;
 }
 .proj-button:hover {
     background-color: #f8e3b7;

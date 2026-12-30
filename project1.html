@@ -7,19 +7,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="./styles/header.css">
     <link rel="stylesheet" type="text/css" href="./styles/content.css">
+    <script type="text/javascript" src="./scripts/navigation.js"></script>
 </head>
 
 <body>
     <!--Navigation Bar-->
-    <!-- TODO: Implement the links -->
     <header>
         <button class="home-button" onclick="window.location.href='./index.html'">
             <h1>Trevor White</h1>
         </button>
-        <button class="nav-button">
+        <button class="nav-button" onclick="window.location.href='./index.html#about'">
             <h1>About</h1>
         </button>
-        <button class="nav-button">
+        <button class="nav-button" onclick="window.location.href='./index.html#projects'">
             <h1>Projects</h1>
         </button>
     </header>
@@ -29,7 +29,7 @@
         <div class="content">
 
             <div style="margin-top: 50px;">
-                <p><a href="./index.html">Projects ></a></p>
+                <p><a href="" onclick="window.history.back()">Projects ></a></p>
             </div>
 
             <img width="1407px" height="300px">
@@ -52,7 +52,7 @@
 
         </div>
 
-        <div class="scroll"></div>
+        <div class="scrollbar"></div>
 
     </main>
 

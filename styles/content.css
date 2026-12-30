@@ -19,7 +19,7 @@ main {
     justify-self: flex-start;
     width: 100%;
 }
-.scroll {
+.scrollbar {
     justify-self: flex-end;
     margin: 50px;
 }

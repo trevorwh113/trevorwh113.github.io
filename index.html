@@ -8,20 +8,20 @@
     <link rel="stylesheet" type="text/css" href="./styles/header.css">
     <link rel="stylesheet" type="text/css" href="./styles/content.css">
     <link rel="stylesheet" type="text/css" href="./styles/proj-button.css">
+    <script type="text/javascript" src="./scripts/navigation.js"></script>
 </head>
 
 
 <body>
     <!--Navigation Bar-->
-    <!-- TODO: Implement the links -->
     <header>
         <button class="home-button" onclick="window.location.href='./index.html'">
             <h1>Trevor White</h1>
         </button>
-        <button class="nav-button">
+        <button class="nav-button" onclick="scrollToId('about')">
             <h1>About</h1>
         </button>
-        <button class="nav-button">
+        <button class="nav-button" onclick="scrollToId('projects')">
             <h1>Projects</h1>
         </button>
     </header>
@@ -31,7 +31,7 @@
     <main style="padding-bottom: 2vh;">
 
         <div class="content">
-            <h1>About</h1>
+            <h1 class="checkpoint" id="about">About</h1>
             <div class="row">
                 <img src="images/Headshot_Profile_TW.png" alt="Profile view of Trevor" width="285px" height="313px">
                 <p>
@@ -43,7 +43,40 @@
                 </p>
             </div>
 
-            <h1>Projects</h1>
+            <h1 class="checkpoint" id="projects">Projects</h1>
+            <button class="proj-button" onclick="window.location.href='./project1.html'">
+                <div class="row">
+                    <img class="proj-icon" src="" alt="">
+                    <div>
+                        <h1>Project Title</h1>
+                        <p>A brief description of the project; a couple descriptive sentences only.</p>
+                    </div>
+                </div>
+                <i class="right-arrow"></i>
+            </button>
+
+            <button class="proj-button" onclick="window.location.href='./project1.html'">
+                <div class="row">
+                    <img class="proj-icon" src="" alt="">
+                    <div>
+                        <h1>Project Title</h1>
+                        <p>A brief description of the project; a couple descriptive sentences only.</p>
+                    </div>
+                </div>
+                <i class="right-arrow"></i>
+            </button>
+        
+            <button class="proj-button" onclick="window.location.href='./project1.html'">
+                <div class="row">
+                    <img class="proj-icon" src="" alt="">
+                    <div>
+                        <h1>Project Title</h1>
+                        <p>A brief description of the project; a couple descriptive sentences only.</p>
+                    </div>
+                </div>
+                <i class="right-arrow"></i>
+            </button>
+
             <button class="proj-button" onclick="window.location.href='./project1.html'">
                 <div class="row">
                     <img class="proj-icon" src="" alt="">
@@ -56,8 +89,7 @@
             </button>
 
         </div>
-
-        <div class="scroll"></div>
+        <div class="scrollbar"></div>
 
     </main>
 
