@@ -23,6 +23,16 @@ main {
     justify-self: flex-end;
     margin: 50px;
 }
+.shaded {
+    background-color: #D6DCE5;
+    color: inherit;
+    text-align: left;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    width: max-content;
+    margin-bottom: 20px;
+}
 
 /* Text content */
 main h1 {
@@ -33,6 +43,12 @@ main h1 {
 }
 main p {
     margin-top: 0px;
+    font-size: 20px;
+    font-weight: normal;
+    font-family: inherit;
+}
+.shaded p {
+    margin: 0px;
     font-size: 20px;
     font-weight: normal;
     font-family: inherit;
