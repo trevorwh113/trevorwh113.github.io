@@ -1,0 +1,39 @@
+body {
+    background-color: #F9F9F8;
+    margin: 0;
+    padding: 0;
+    color: #111D33;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main {
+    display: flex;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.row {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+.content {
+    justify-self: flex-start;
+    width: 100%;
+}
+.scroll {
+    justify-self: flex-end;
+    margin: 50px;
+}
+
+/* Text content */
+main h1 {
+    font-size: 25px;
+    font-weight: normal;
+    font-family: inherit;
+    margin-top: 50px;
+}
+main p {
+    margin-top: 0px;
+    font-size: 20px;
+    font-weight: normal;
+    font-family: inherit;
+}
