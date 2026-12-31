@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Medicine Management System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./styles/header.css">
+    <link rel="stylesheet" type="text/css" href="./styles/content.css">
+    <script type="text/javascript" src="./scripts/navigation.js"></script>
+</head>
+
+<body>
+    <!--Navigation Bar-->
+    <header>
+        <button class="home-button" onclick="window.location.href='./index.html'">
+            <h1>Trevor White</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#about'">
+            <h1>About</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#games'">
+            <h1>Games</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#projects'">
+            <h1>Projects</h1>
+        </button>
+    </header>
+
+    <!-- Main Page -->
+    <main style="padding-bottom: 2vh;">
+        <div class="content">
+
+            <div style="margin-top: 50px;">
+                <p><a href="" onclick="window.history.back()">Projects ></a></p>
+            </div>
+
+            <img src="images/Med_Mangement.png" alt="Landing page of the Medicine Management System" height="300px">
+
+            <h1>Medicine Management System</h1>
+
+            <div class="shaded">
+                <p>Queen's University · Sep-Dec 2024 · Web Dev · QA ·
+                    <a href="https://github.com/trevorwh113/Web_Dev_QA_Project">GitHub</a>
+                </p>
+            </div>
+
+            <div>
+                <p>
+                    This software quality assurance project was completed over the course of 12 weeks, and entailed designing and 
+                    developing a web application prototype alongside a full collection of test suites. The task was to create a Medicine 
+                    Management System. Based on this criteria, we generated a basic specification from which we selected a subset to 
+                    focus on:
+                </p>
+                <ol>
+                    <li>Administrators shall be able to create a prescription order for a client.</li>
+                    <li>Administrators shall be able to view and update the status of a client’s prescription.</li>
+                    <li>Administrators shall be able to search their inventory for detailed information about a particular drug, namely its identifiers, quantity in stock, dosage instructions, ingredients, and side effects.</li>
+                </ol>
+                <p>
+                    Front-end functionality and database integration was implemented for all three features, and a series of unit, 
+                    integration, and end-to-end tests created thereafter. Likewise, a code coverage analysis was performed. As a result 
+                    of the testing efforts, action was taken to resolve bugs and weaknesses, delivering a high-quality product.
+                </p>
+                <p>
+                    The web application was developed following a RESTful architecture (clean urls) using HTML, CSS, and JavaScript 
+                    for the front-end, a Flask framework for the Python back-end, and MongoDB for the database. Accross the levels of
+                    automated testing, we used Pytest and Playwright.
+                </p>
+                <p>
+                    This was a group project developed in collaboration with Sophia Pagazani and Aniss Hamouda.
+                </p>
+            </div>
+        </div>
+
+        <div class="scrollbar"></div>
+
+    </main>
+
+</body>
+</html>

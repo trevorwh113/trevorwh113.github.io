@@ -47,6 +47,9 @@ main p {
     font-weight: normal;
     font-family: inherit;
 }
+main li {
+    font-size: 20px;
+}
 .shaded p {
     margin: 0px;
     font-size: 20px;
