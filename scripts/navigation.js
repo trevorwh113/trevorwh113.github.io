@@ -50,5 +50,27 @@ class NavBar extends HTMLElement {
     }
 }
 
+class ProjectsLink extends HTMLElement {
+    connectedCallback() {
+        this.innerHTML = `
+            <div style="margin-top: 50px;">
+                <p><a href="./index.html#projects">Projects ></a></p>
+            </div>
+        `;
+    }
+}
+
+class GamesLink extends HTMLElement {
+    connectedCallback() {
+        this.innerHTML = `
+            <div style="margin-top: 50px;">
+                <p><a href="./index.html#games">Games ></a></p>
+            </div>
+        `;
+    }
+}
+
 customElements.define("nav-bar-home", NavBarHome);
 customElements.define("nav-bar", NavBar);
+customElements.define("projects-link", ProjectsLink);
+customElements.define("games-link", GamesLink);
