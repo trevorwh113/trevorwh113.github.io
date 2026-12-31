@@ -9,6 +9,11 @@ header {
     top: 0;
     z-index: 999;
 }
+nav {
+    position: sticky;
+    height: inherit;
+    float: inline-start;
+}
 header h1 {
     font-size: 22px;
     font-weight: normal;
