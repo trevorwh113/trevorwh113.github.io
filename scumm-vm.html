@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>ScummVM Analysis</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./styles/header.css">
+    <link rel="stylesheet" type="text/css" href="./styles/content.css">
+    <script type="text/javascript" src="./scripts/navigation.js"></script>
+</head>
+
+<body>
+    <!--Navigation Bar-->
+    <header>
+        <button class="home-button" onclick="window.location.href='./index.html'">
+            <h1>Trevor White</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#about'">
+            <h1>About</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#games'">
+            <h1>Games</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#projects'">
+            <h1>Projects</h1>
+        </button>
+    </header>
+
+    <!-- Main Page -->
+    <main style="padding-bottom: 2vh;">
+        <div class="content">
+
+            <div style="margin-top: 50px;">
+                <p><a href="" onclick="window.history.back()">Projects ></a></p>
+            </div>
+
+            <img src="images/ScummVM.PNG" alt="Dashboard view of the Job Journal prototype" height="300px">
+
+            <h1>ScummVM Analysis</h1>
+
+            <div class="shaded">
+                <p>Queen's University · Sep-Dec 2024 · Software Architecture · 
+                    <a href="https://github.com/trevorwh113/Soft_Arch_Project">GitHub</a>
+                </p>
+            </div>
+
+            <div>
+                <p>
+                    This project tested our ability to inspect, understand, and construct key architecture for a large software project. 
+                    Given an open-source project, we had three objectives:                
+                </p>
+                <ol>
+                    <li>Using the wealth of documentation and reference architectures, derive a conceptual architecture for the software.</li>
+                    <li>By viewing the source code, construct a concrete architecture and analyze its differences.</li>
+                    <li>Suggest and design an architectural enhancement for the project.</li>
+                </ol>
+                <p>
+                    For our year, the open-source project in question was <i>ScummVM</i>, a tool that re-creates and replaces the 
+                    executables for many old adventure and point-and-click games, enabling them to be played on non-native 
+                    environments provided only the original game files. You can learn more about ScummVM <a href="https://www.scummvm.org/">here</a>. 
+                    In addition, we were also tasked with examining the architecture of a particular subsystem: 
+                    the <i>SCI game engine</i>.
+                </p>
+                <p>
+                    We made use of official ScummVM and SCI wikis to form the conceptual architecture, and relied on the Understand 
+                    tool visualize dependency graphs between the various code modules for the concrete architecture. These architectures
+                    are expressed through box-and-line diagrams, and specific use cases are illustrated via sequence diagrams.
+                </p>
+                <p>
+                    This project was completed as a part of CISC322/326: Software/Game Architecture at Queen's University. We 
+                    delievered three detailed reports and video presentations, focusing on each of the three objectives. Reports 
+                    and presentation slides are available in this repository. The presentation videos can be viewed here:
+                </p>
+            </div>
+
+            <div class="shaded">
+                <p> 
+                    <a href="https://drive.google.com/file/d/1lB1F-s53sEy7AYgfC4dbu62wrzjpFZP5/view">Conceptual Architecture</a> · 
+                    <a href="https://drive.google.com/file/d/10vyVWKhZQuWoTSg6qtGpZEr9Pc0lDDvm/view">Concrete Architecture</a> · 
+                    <a href="https://drive.google.com/file/d/1kXdq-cBlybVMBoqo1cDoGA80Zsxd5KG1/view">Architectural Enhancement</a>
+                </p>
+            </div>
+
+            <div>
+                <p>
+                    As the team lead for our group of six students, I organized and hosted weekly meetings to keep the project on track. 
+                    I also made sure to be knowledgable about the software so that my teammates could rely on me as a resource. Thank you
+                    to everyone who worked on the project: Sophia Pagazani, Nicole Hernandez, Nasreen Mir, Aniss Hamouda, and Claire Whelan.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="scrollbar"></div>
+
+    </main>
+
+</body>
+</html>
