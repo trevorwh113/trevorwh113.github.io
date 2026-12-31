@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Trashcan Optimization</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./styles/header.css">
+    <link rel="stylesheet" type="text/css" href="./styles/content.css">
+    <script type="text/javascript" src="./scripts/navigation.js"></script>
+</head>
+
+<body>
+    <nav-bar></nav-bar>
+
+    <!-- Main Page -->
+    <main style="padding-bottom: 2vh;">
+        <div class="content">
+
+            <div style="margin-top: 50px;">
+                <p><a href="" onclick="window.history.back()">Projects ></a></p>
+            </div>
+
+            <img src="images/Trashcan_EA.png" alt="Vizualization of the buildings and roads in the EA input" height="300px">
+
+            <h1>Trashcan Optimization</h1>
+
+            <div class="shaded">
+                <p>Queen's University · Sep-Dec 2026 · Evolutionary Algorithm · AI · 
+                    <a href="https://github.com/trevorwh113/CISC455_Evolutionary_Algorithm">GitHub</a>
+                </p>
+            </div>
+
+            <div>
+                <p>
+                    This project tasked us with implementing an evolutionary algorithm to solve a problem of our choosing. Inspired 
+                    by Walt Disney and famous theme parks, we chose trashcan placement optimization; no one should be more than 30 meters
+                    from a trashcan.
+                </p>
+                <p>  
+                    Our algorithm aims to minimize the walking distance from a trash can to any point on the map 
+                    while simultaneously minimizing the amount of trash cans used. Thus, its solutions is a vector of coordinates 
+                    representing the location of trashcans. All paramters and hyper-parameters described below
+                    were optimized and selectd based on multiple rounds of testing on 3 different maps and 150 generations.
+                </p>
+                <p>
+                    <b>Input:</b> The EA eovles trash can placements within the generated 2D city map. The map is divided into tiles, either free space, 
+                    buildings, or roads. Buildings cannot contain trashcans and act as obstacles, while roads tiles cannot hold trashcans 
+                    while maintaining line-of-sight. Roads and buildings are procedurally generated using a set of rules.
+                </p>
+                <p>
+                    <b>Fitness:</b> Fitness of solutions are calculated by assigning a score to each coordinate on the map. This score indicates how far that 
+                    coordinate is from a trash can. The lower the fitness score of a solution, the more optimal. Penalties are applied to 
+                    manage the objectives. Tile that are not-reachable and higher distances result in higher penalties. Furthermore, each 
+                    additional trashcan placed negatively impacts the fitness.
+                </p>
+                <p>
+                    <b>Variation:</b> Mutation uses a probabilistic selection of 3 basic operators: add a trashcan, remove one, or 
+                    modify one by creeping its position by a small amount. The tuned values for each of these basic operator are 33%.
+                    Moreover, the recombination strategy is n-point crossover with n = 2 based on experiemental results.                    
+                </p>
+                <p>
+                    <b>Output:</b> Every 10 generations, the best solution is printed to the console. The final solution is also printed to the 
+                    console at the end of the run. These solutions can be saved to an HTML to be visualized.
+                </p>
+                <p>
+                    This project was completed in conjuntion with Claire Whelan, Nicole Hernandez, Emma Leitch-Blais, and Maria Kobilaski.
+                    Implementation tasks were divided for independent work, and weekly meetings were held to decide the problem setting and
+                    discuss, design, and integrate the algorithm behaviour and components. Special thanks to Maria for providing the concept
+                    and Nicole for leading the team.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="scrollbar"></div>
+
+    </main>
+
+</body>
+</html>
