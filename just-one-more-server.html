@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Just One More Server</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./styles/header.css">
+    <link rel="stylesheet" type="text/css" href="./styles/content.css">
+    <script type="text/javascript" src="./scripts/navigation.js"></script>
+</head>
+
+<body>
+    <!--Navigation Bar-->
+    <header>
+        <button class="home-button" onclick="window.location.href='./index.html'">
+            <h1>Trevor White</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#about'">
+            <h1>About</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#games'">
+            <h1>Games</h1>
+        </button>
+        <button class="nav-button" onclick="window.location.href='./index.html#projects'">
+            <h1>Projects</h1>
+        </button>
+    </header>
+
+    <!-- Main Page -->
+    <main style="padding-bottom: 2vh;">
+        <div class="content">
+
+            <div style="margin-top: 50px;">
+                <p><a href="" onclick="window.history.back()">Games ></a></p>
+            </div>
+
+            <img src="images/Just_One_More_Server.png" alt="The player attempting to steal from a server.">
+
+            <h1>Just One More Server</h1>
+
+            <div class="shaded">
+                <p>Queen's University · Sep-Dec 2026 · Game Dev · AI · Unity · 
+                    <a href="https://github.com/trevorwh113/CISC486_Group_5_Project">GitHub</a> · 
+                    <a href="https://trevorwh113.itch.io/just-one-more-server">Itch.io</a>
+                </p>
+            </div>
+
+            <div>
+                <p>
+                    <i>Just One More Server</i> is a top-down maze stealth game. The player's objective is to steal from all the servers in a 
+                    data centre, sneaking around guards that will chase them out. The player navigates through obstacles while also avoiding 
+                    cameras that signal the player's location to the guards. The player must also chase down janitors who hold keys to 
+                    grant access to certain areas of the map. As the player steals from each server, they construct a code which unlocks 
+                    the door to the final server. Once the final server is nabbed, the game turns into a fast escape with permanently 
+                    alerted guards.
+                </p>
+                <p>
+                    Enemy agents use simple finite state machines to coordinate their movements seemlessly. Guards either patrol, chase,
+                    or investigate, while janitors wander, flee, and rest. Movements are realized using Unity's NavMeshAgents to handle
+                    the steering forces. To improve replayability, the final code is randomized with each playthrough. The score and final
+                    code are tracked by the global game manager and updated using Unity GameEvents.
+                </p>
+                <p>
+                    The final level has been balanced to provide a difficult challenge. The number of servers to find, positioning
+                    of cameras and guards, and the building's layout require a careful strategy.
+                </p>
+                <p>
+                    In early prototypes, enemy pathforming intermittently occurred before node objects were instantiated, which we resolved easily by enforcing the dependency. 
+                    Another challenge was that collision detection became faulty when importing the 3D model for the player, as they now had several hitboxes. This was 
+                    fixed by ignoring those extra collisions. Lastly, rendering accross different operating systems was initially inconsistent.
+                    The floor appeared dark and camera flashlights did not show. Debugging helped us identify the issue (the floor plane had
+                    a height of 0), making it compatible with Windows, MacOS, and Linux.
+                </p>
+                <p>
+                    This project was developed in the fall 2026 as the final project component of CISC 486 at Queen's University using
+                    Unity and free assets from the Unity Asset Store. All the code is written by hand; AI coding assistants were used 
+                    sparingly to help debug features. The game features in the Queen's Holiday Game Jam of 2026. A big thanks 
+                    to all the developers: Huy Truong, Joshua Yarussky, and Trevor White.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="scrollbar"></div>
+
+    </main>
+
+</body>
+</html>
