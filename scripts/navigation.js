@@ -15,11 +15,11 @@ class NavBarHome extends HTMLElement {
                 <button class="nav-button" onclick="scrollToId('about')">
                     <h1>About</h1>
                 </button>
-                <button class="nav-button" onclick="scrollToId('games')">
-                    <h1>Games</h1>
-                </button>
                 <button class="nav-button" onclick="scrollToId('projects')">
                     <h1>Projects</h1>
+                </button>
+                <button class="nav-button" onclick="scrollToId('games')">
+                    <h1>Games</h1>
                 </button>
             </nav>
             </header>
@@ -38,11 +38,11 @@ class NavBar extends HTMLElement {
                 <button class="nav-button" onclick="window.location.href='./index.html#about'">
                     <h1>About</h1>
                 </button>
-                <button class="nav-button" onclick="window.location.href='./index.html#games'">
-                    <h1>Games</h1>
-                </button>
                 <button class="nav-button" onclick="window.location.href='./index.html#projects'">
                     <h1>Projects</h1>
+                </button>
+                <button class="nav-button" onclick="window.location.href='./index.html#games'">
+                    <h1>Games</h1>
                 </button>
             </nav>
             </header>
